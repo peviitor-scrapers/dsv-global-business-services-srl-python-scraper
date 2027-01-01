@@ -1,0 +1,10 @@
+{
+  "id": "27335130",
+  "company": "DSV GLOBAL BUSINESS SERVICES S.R.L.",
+  "brand": "DSV GBS",
+  "status": "activ",
+  "location": ["București"],
+  "website": ["https://www.dsv.com"],
+  "career": ["https://www.dsv.com/en/careers/job-search?query=&location=Romania"],
+  "scraperFile": "https://github.com/peviitor-scrapers/dsv-global-business-services-srl-python-scraper/actions/workflows/scrape.yml"
+}
