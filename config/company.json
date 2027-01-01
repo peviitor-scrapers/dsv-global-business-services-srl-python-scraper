@@ -6,5 +6,5 @@
   "location": ["București"],
   "website": ["https://www.dsv.com"],
   "career": ["https://www.dsv.com/en/careers/job-search?query=&location=Romania"],
-  "scraperFile": "https://github.com/peviitor-scrapers/dsv-global-business-services-srl-python-scraper/actions/workflows/scrape.yml"
+  "scraperFile": "https://github.com/peviitor-scrapers/dsv-global-business-services-srl-python-scraper"
 }
